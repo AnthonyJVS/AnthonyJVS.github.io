@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <!-- Original artwork for AnthonyOS (CC0): low-contrast mountains and pine forest. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d1d1d"/>
+      <stop offset="0.6" stop-color="#161616"/>
+      <stop offset="1" stop-color="#0f0f0f"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bbbbbb" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#bbbbbb" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#bbbbbb" stop-opacity="0"/>
+    </linearGradient>
+    <path id="pine" d="M0 0 L-9 22 L-4 22 L-15 46 L-6 46 L-20 74 L-7 74 L-25 104 L-3 104 L-3 116 L3 116 L3 104 L25 104 L7 74 L20 74 L6 46 L15 46 L4 22 L9 22 Z"/>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.035 0"/>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <!-- Far range -->
+  <path fill="#202020" d="M0 640 L140 560 L230 590 L360 470 L450 520 L560 420 L650 480 L760 430 L860 500 L960 455 L1060 520 L1180 470 L1300 540 L1420 470 L1540 520 L1660 440 L1780 500 L1920 450 L1920 1080 L0 1080 Z"/>
+  <!-- Main peak with lit faces -->
+  <path fill="#262626" d="M760 760 L1010 470 L1080 420 L1150 300 L1215 380 L1290 360 L1420 520 L1560 600 L1720 720 Z"/>
+  <path fill="#353535" d="M1150 300 L1215 380 L1190 400 L1170 372 L1140 430 L1110 410 Z"/>
+  <path fill="#303030" d="M1215 380 L1290 360 L1330 420 L1290 412 L1262 444 Z"/>
+  <path fill="#2c2c2c" d="M1080 420 L1110 410 L1090 470 L1060 452 Z"/>
+  <!-- Left shoulder -->
+  <path fill="#232323" d="M0 760 L120 650 L210 610 L300 560 L380 600 L470 580 L620 690 L780 760 Z"/>
+  <path fill="#2e2e2e" d="M300 560 L340 584 L318 600 L296 590 L270 610 Z"/>
+  <rect y="560" width="1920" height="260" fill="url(#mist)"/>
+  <!-- Mid hills -->
+  <path fill="#181818" d="M0 820 L180 760 L360 790 L520 740 L700 790 L900 760 L1100 800 L1300 750 L1500 790 L1700 750 L1920 790 L1920 1080 L0 1080 Z"/>
+  <!-- Back tree line -->
+  <g fill="#151515">
+    <use xlink:href="#pine" transform="translate(40 700) scale(0.9)"/>
+    <use xlink:href="#pine" transform="translate(95 690) scale(1.1)"/>
+    <use xlink:href="#pine" transform="translate(150 712) scale(0.8)"/>
+    <use xlink:href="#pine" transform="translate(210 700) scale(1)"/>
+    <use xlink:href="#pine" transform="translate(600 730) scale(0.7)"/>
+    <use xlink:href="#pine" transform="translate(650 720) scale(0.85)"/>
+    <use xlink:href="#pine" transform="translate(705 735) scale(0.65)"/>
+    <use xlink:href="#pine" transform="translate(1180 735) scale(0.7)"/>
+    <use xlink:href="#pine" transform="translate(1230 725) scale(0.8)"/>
+    <use xlink:href="#pine" transform="translate(1290 740) scale(0.6)"/>
+    <use xlink:href="#pine" transform="translate(1660 700) scale(0.95)"/>
+    <use xlink:href="#pine" transform="translate(1720 690) scale(1.1)"/>
+    <use xlink:href="#pine" transform="translate(1785 705) scale(0.85)"/>
+    <use xlink:href="#pine" transform="translate(1850 695) scale(1)"/>
+  </g>
+  <!-- Front forest, heavier at the edges so the centre stays quiet behind the windows -->
+  <g fill="#0e0e0e">
+    <use xlink:href="#pine" transform="translate(-10 690) scale(2.4)"/>
+    <use xlink:href="#pine" transform="translate(70 760) scale(2)"/>
+    <use xlink:href="#pine" transform="translate(150 720) scale(2.3)"/>
+    <use xlink:href="#pine" transform="translate(230 800) scale(1.7)"/>
+    <use xlink:href="#pine" transform="translate(300 830) scale(1.5)"/>
+    <use xlink:href="#pine" transform="translate(380 860) scale(1.3)"/>
+    <use xlink:href="#pine" transform="translate(470 880) scale(1.1)"/>
+    <use xlink:href="#pine" transform="translate(560 890) scale(1)"/>
+    <use xlink:href="#pine" transform="translate(860 900) scale(0.9)"/>
+    <use xlink:href="#pine" transform="translate(940 895) scale(1)"/>
+    <use xlink:href="#pine" transform="translate(1020 905) scale(0.85)"/>
+    <use xlink:href="#pine" transform="translate(1380 885) scale(1.1)"/>
+    <use xlink:href="#pine" transform="translate(1460 870) scale(1.3)"/>
+    <use xlink:href="#pine" transform="translate(1540 840) scale(1.5)"/>
+    <use xlink:href="#pine" transform="translate(1620 800) scale(1.8)"/>
+    <use xlink:href="#pine" transform="translate(1700 750) scale(2.1)"/>
+    <use xlink:href="#pine" transform="translate(1790 710) scale(2.4)"/>
+    <use xlink:href="#pine" transform="translate(1880 680) scale(2.6)"/>
+  </g>
+  <rect y="990" width="1920" height="90" fill="#0c0c0c"/>
+  <rect width="1920" height="1080" filter="url(#grain)"/>
+</svg>
