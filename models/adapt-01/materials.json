@@ -1,0 +1,353 @@
+{
+ "_about": {
+  "uv": "box projection, 1 UV unit = 20 mm on every part; repeat is relative to that",
+  "textures": "tileable bakes of the Blender Noise node used in Cycles (4D torus), not per-part bakes",
+  "normalScale": "slopes are stored amplified; normalScale restores the Cycles slope",
+  "roughnessMap": "green channel multiplies override.roughness; wrap = repeat, colour space = linear (no sRGB)",
+  "anisotropy": "Cycles uses a radial tangent around Z; browser tangents follow the UVs, so direction differs"
+ },
+ "materials": {
+  "piano_black": {
+   "override": {
+    "clearcoatRoughness": 0.03
+   }
+  },
+  "satin_silver": {
+   "normalMap": "tex/metal_flake_normal.jpg",
+   "repeat": [
+    4.0,
+    4.0
+   ],
+   "normalScale": [
+    0.0833,
+    0.0833
+   ],
+   "override": {}
+  },
+  "matte_graphite": {
+   "normalMap": "tex/plastic_grain_normal.jpg",
+   "repeat": [
+    2.0,
+    2.0
+   ],
+   "normalScale": [
+    0.1421,
+    0.1421
+   ],
+   "override": {}
+  },
+  "smoked_pc": {
+   "override": {
+    "clearcoatRoughness": 0.03,
+    "ior": 1.58,
+    "thickness": 0.002
+   }
+  },
+  "pa_gf_grey": {
+   "normalMap": "tex/plastic_grain_normal.jpg",
+   "repeat": [
+    2.0,
+    2.0
+   ],
+   "normalScale": [
+    0.1421,
+    0.1421
+   ],
+   "override": {}
+  },
+  "pom_white": {
+   "override": {
+    "_note": "Cycles uses subsurface 0.15; no glTF equivalent"
+   }
+  },
+  "steel": {
+   "roughnessMap": "tex/brushed_roughness.jpg",
+   "repeat": [
+    1.0,
+    4.0
+   ],
+   "override": {
+    "roughness": 0.32,
+    "anisotropy": 0.65
+   }
+  },
+  "motor_can": {
+   "roughnessMap": "tex/brushed_roughness.jpg",
+   "repeat": [
+    1.0,
+    4.0
+   ],
+   "override": {
+    "roughness": 0.37,
+    "anisotropy": 0.4
+   }
+  },
+  "rubber": {
+   "normalMap": "tex/rubber_normal.jpg",
+   "repeat": [
+    2.0,
+    2.0
+   ],
+   "normalScale": [
+    0.2091,
+    0.2091
+   ],
+   "override": {}
+  },
+  "tpe_black": {
+   "normalMap": "tex/rubber_normal.jpg",
+   "repeat": [
+    2.0,
+    2.0
+   ],
+   "normalScale": [
+    0.2091,
+    0.2091
+   ],
+   "override": {}
+  },
+  "nylon_bristle": {
+   "normalMap": "tex/plastic_grain_normal.jpg",
+   "repeat": [
+    2.0,
+    2.0
+   ],
+   "normalScale": [
+    0.1421,
+    0.1421
+   ],
+   "override": {}
+  },
+  "tpu_clear": {
+   "override": {
+    "ior": 1.5,
+    "thickness": 0.0
+   }
+  },
+  "fr4": {
+   "override": {}
+  },
+  "copper_flex": {
+   "override": {}
+  },
+  "accent_blue": {
+   "override": {}
+  },
+  "glass_dark": {
+   "override": {
+    "clearcoatRoughness": 0.03
+   }
+  },
+  "internal": {
+   "normalMap": "tex/plastic_grain_normal.jpg",
+   "repeat": [
+    2.0,
+    2.0
+   ],
+   "normalScale": [
+    0.1421,
+    0.1421
+   ],
+   "override": {}
+  },
+  "smoked_bin": {
+   "override": {
+    "ior": 1.5,
+    "thickness": 0.002
+   }
+  },
+  "valve_clear": {
+   "override": {
+    "ior": 1.5,
+    "thickness": 0.002
+   }
+  },
+  "duct_grey": {
+   "normalMap": "tex/plastic_grain_normal.jpg",
+   "repeat": [
+    2.0,
+    2.0
+   ],
+   "normalScale": [
+    0.1421,
+    0.1421
+   ],
+   "override": {}
+  },
+  "hepa": {
+   "override": {}
+  },
+  "fan_grey": {
+   "normalMap": "tex/plastic_grain_normal.jpg",
+   "repeat": [
+    2.0,
+    2.0
+   ],
+   "normalScale": [
+    0.1421,
+    0.1421
+   ],
+   "override": {}
+  },
+  "servo_blue": {
+   "override": {
+    "clearcoatRoughness": 0.03
+   }
+  },
+  "cell_wrap": {
+   "override": {
+    "clearcoatRoughness": 0.03
+   }
+  },
+  "plate_grey": {
+   "normalMap": "tex/plastic_grain_normal.jpg",
+   "repeat": [
+    2.0,
+    2.0
+   ],
+   "normalScale": [
+    0.1421,
+    0.1421
+   ],
+   "override": {}
+  },
+  "chip_black": {
+   "override": {}
+  },
+  "brass": {
+   "override": {}
+  },
+  "aluminium": {
+   "override": {}
+  },
+  "tpe_skirt": {
+   "normalMap": "tex/rubber_normal.jpg",
+   "repeat": [
+    2.0,
+    2.0
+   ],
+   "normalScale": [
+    0.2091,
+    0.2091
+   ],
+   "override": {}
+  },
+  "light_ring": {
+   "override": {
+    "ior": 1.5,
+    "thickness": 0.002
+   }
+  },
+  "contact_nickel": {
+   "override": {}
+  },
+  "rim_grey": {
+   "override": {
+    "clearcoatRoughness": 0.03
+   }
+  },
+  "gold": {
+   "override": {}
+  },
+  "nickel": {
+   "override": {}
+  },
+  "alu": {
+   "override": {}
+  },
+  "copper": {
+   "override": {}
+  },
+  "kapton": {
+   "override": {
+    "clearcoatRoughness": 0.03
+   }
+  },
+  "ceramic": {
+   "override": {}
+  },
+  "conn_white": {
+   "override": {}
+  },
+  "fishpaper": {
+   "override": {}
+  },
+  "cap_sleeve": {
+   "override": {
+    "clearcoatRoughness": 0.03
+   }
+  },
+  "chip_mark": {
+   "override": {}
+  },
+  "ferrite": {
+   "override": {}
+  },
+  "cap_stripe": {
+   "override": {
+    "clearcoatRoughness": 0.03
+   }
+  },
+  "fr4_trace": {
+   "override": {}
+  },
+  "fr4_blue": {
+   "override": {}
+  },
+  "led_clear": {
+   "override": {
+    "ior": 1.5,
+    "thickness": 0.002
+   }
+  },
+  "xt_yellow": {
+   "override": {}
+  },
+  "wire_red": {
+   "override": {}
+  },
+  "wire_black": {
+   "override": {}
+  },
+  "wire_brown": {
+   "override": {}
+  },
+  "wire_orange": {
+   "override": {}
+  },
+  "wire_yellow": {
+   "override": {}
+  },
+  "wire_white": {
+   "override": {}
+  },
+  "label_white": {
+   "override": {}
+  },
+  "label_black": {
+   "override": {
+    "clearcoatRoughness": 0.03
+   }
+  },
+  "weld": {
+   "override": {}
+  },
+  "solder": {
+   "override": {}
+  },
+  "cell_ring": {
+   "override": {}
+  },
+  "disc_cap": {
+   "override": {
+    "clearcoatRoughness": 0.03
+   }
+  },
+  "hotmelt": {
+   "override": {}
+  },
+  "winding": {
+   "override": {}
+  }
+ }
+}
